@@ -1,0 +1,80 @@
+.is-user-avatar {
+    &.has-max-width {
+        max-width: $size-base * 7;
+    }
+
+    &.is-aligned-center {
+        margin: 0 auto;
+    }
+
+    img {
+        margin: 0 auto;
+        border-radius: $radius-rounded;
+    }
+}
+
+.icon.has-update-mark {
+    position: relative;
+
+    &:after {
+        content: '';
+        width: $icon-update-mark-size;
+        height: $icon-update-mark-size;
+        position: absolute;
+        top: 1px;
+        right: 1px;
+        background-color: $icon-update-mark-color;
+        border-radius: $radius-rounded;
+    }
+}
+
+/**
+ * Banner - Owl Carousel
+ */
+.owl-carousel.owl-theme {
+    .owl-nav {
+        margin-top: 0;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 9999999;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding: 0 10% 0;
+
+        .owl-prev, .owl-next {
+            font-size: 45px;
+            background: transparent;
+            border-radius: 3px;
+            padding: 5px 20px;
+        }
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .owl-carousel.owl-theme {
+        .owl-nav {
+            .owl-prev, .owl-next {
+                &:hover {
+                    background: none;
+                }
+            }
+        }
+    }
+}
+
+/**
+ *
+ */
+@media only screen and (max-width: 600px) {
+    .vueperslides__parallax-wrapper {
+        padding-bottom: 100% !important;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .vueperslides__parallax-wrapper {
+        padding-bottom: 50% !important;
+    }
+}

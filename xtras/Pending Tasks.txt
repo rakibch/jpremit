@@ -1,0 +1,30 @@
+Not Working:
+-----------------------------------
+1. Admin > Top Page > JRF Eco Card (Save not working)
+2. Admin > Top Page > JRF Black Remit Card (Save not working)
+
+3. Admin > About Us Page > CEO Image and Message (Save not working)
+
+4. Admin > Common > Documents (List is missing)
+5. Admin > Common > Calculator (Save not working)
+
+6. Admin > Rates > Rate - Countrywise (List & Update & Delete not integrated)
+7. Admin > Rates > Service Rate (List & Update & Delete not integrated)
+
+9. Profile > Edit Profile & Change Password & Profile (Not Working)
+10. Top Navigation > Setting & Messages & Logout (Not Working)
+
+
+Blog Issues:
+1. JRF Blog -> “Leave a Reply” on news
+
+New modification list
+-0-0-------------------------------------------------
+Country Activation - Need List
+Rate - Country Wise - Show data on edit mode
+Edit option for Service Rate
+
+
+
+-----------------------------------------
+3.
